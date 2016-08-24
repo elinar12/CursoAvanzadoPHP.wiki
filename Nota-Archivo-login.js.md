@@ -1,5 +1,5 @@
 ## **login.js**
-## **RUTA:** **CursoAvanzadoPHP/views/app/js/login.js**
+## **CursoAvanzadoPHP/views/app/js/login.js**
 
 
 
