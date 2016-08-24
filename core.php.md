@@ -1,4 +1,4 @@
-CursoAvanzadoPHP\core
+CursoAvanzadoPHP/core/core.php
 // refenc core.php define('HTML_DIR','html/');  (1)
 
 Codigo: define('HTML_DIR','html/');
