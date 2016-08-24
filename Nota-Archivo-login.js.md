@@ -14,17 +14,6 @@ elemento del formulario ***[user_login]*** y se le asigna a la variable ***[user
 
 **Codigo:&nbsp;&nbsp;&nbsp;&nbsp;form = 'user=' + user + '&pass=' + pass + '&sesion=' + sesion;**
 
-    La variable form se le asigna los valores que va necesitar Ajax para las consultas y datos requeridos para cada evento que vayamos a realizar y los devuelve. Para el codigo:  [connect.send(form);]
-
-La instruccion enviada seria:    XMLHttpRequest.send(form);
-
-
-refenc login.js variable connect   (3)
-
-Codigo: connect = window.XMLHttpRequest ? new XMLHttpRequest() : new ActiveXObject('Microsoft.XMLHTTP');
-
-    Se Verifica si en el objeto [window] que es la ventana del navegador, que este presente la propiedad [XMLHttpRequest] y con la instruccion en AJAX es si existe [?] se crea la instancia [XMLHttpRequest] y se asigna a la variable [connect].
-
 Sino que es la instruccion [:] procedemos crear una instancia [ActiveXObject] con el objeto [Microsoft] que es la ventana de del navegador con la propiedad [XMLHTTP].
 
 El objeto XMLHttpRequest: Que proporciona la comunicación asíncrona entre las aplicaciones web y los servidores subyacentes y servicios de oficina. Con el objeto XMLHttpRequest, los clientes pueden recuperar y enviar datos XML directamente al servidor Web sin tener que recargar la página.
