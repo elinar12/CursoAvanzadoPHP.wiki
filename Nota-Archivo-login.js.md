@@ -3,7 +3,7 @@
 
 **Codigo:&nbsp;&nbsp;&nbsp;&nbsp;user = __('user_login').value**
 
-* Con la funcion llamada ***[ __ ]*** que contiene la instruccion ***[ document.getElementById(id) ]***
+* Con la funcion llamada ***[ __ ]*** que contiene la instruccion ***[ document.getElementById(id)]***
 concantenado con la propiedad ***[.value]*** Se accede y se obtiene el valor del
 elemento del formulario ***[user_login]*** y se le asigna a la variable ***[user]***
 
