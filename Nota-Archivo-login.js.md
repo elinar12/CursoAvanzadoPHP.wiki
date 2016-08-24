@@ -7,7 +7,7 @@
 concantenado con la propiedad ***[.value]*** Se accede y se obtiene el valor del
 elemento del formulario ***[user_login]*** y se le asigna a la variable ***[user]***
 
-La instruccion enviada seria:  document.getElementById('user_login').value
+La instruccion enviada seria:&nbsp;&nbsp;**document.getElementById('user_login').value**
 
 
 refenc login.js variable form   (2)
