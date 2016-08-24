@@ -67,8 +67,23 @@ Codigo:require('core/bin/functions/Encrypt.php');
 Los archivos son incluidos con base en la ruta de acceso (core/bin/functions/Encrypt.php) o, si ninguna es dada. Si el archivo no se encuentra emitirá un error fatal..
 
 
-// refenc require('core/bin/functions/Users.php');  (8)
+// refenc core.php require('core/bin/functions/Encrypt.php');  (7)
+
+Codigo:require('core/bin/functions/Encrypt.php');
+
+Los archivos son incluidos con base en la ruta de acceso (core/bin/functions/Encrypt.php) o, si ninguna es dada. Si el archivo no se encuentra emitirá un error fatal..
+
+
+// refenc core.php require('core/bin/functions/Users.php');  (8)
 
 Codigo: require('core/bin/functions/Users.php');
 
 Los archivos son incluidos con base en la ruta de acceso (core/bin/functions/Encrypt.php) o, si ninguna es dada. Si el archivo no se encuentra emitirá un error fatal..
+
+// refenc core.php $users = Users();  (9)
+
+Codigo: $users = Users();
+
+La Variable $user va tener el valor de la [Funcion Users();]
+
+// refenc CursoAvanzadoPHP/core/bin/functions/Users.php
