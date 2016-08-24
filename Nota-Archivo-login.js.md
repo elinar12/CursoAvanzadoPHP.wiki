@@ -1,6 +1,7 @@
-# **RUTA:** **CursoAvanzadoPHP/views/app/js/login.js**
+# **login.js**
+## **RUTA:** **CursoAvanzadoPHP/views/app/js/login.js**
 
-### **login.js**
+
 
 ## refenc login.js funcion__('user_login').value  (1)
 
