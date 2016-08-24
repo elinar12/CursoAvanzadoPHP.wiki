@@ -4,7 +4,9 @@
 **refenc login.js funcion__('user_login').value  (1)**
 **Codigo:  user = __('user_login').value**
 
-     Con la funcion llamada **__**que contiene la instruccion **document.getElementById(id)**  concantenado con la propiedad .value] Se accede y se obtiene el valor del elemento del formulario user_login y se le asigna a la variable user.
+* Con la funcion llamada ***[ __ ]*** que contiene la instruccion ***[ document.getElementById(id) ]***
+concantenado con la propiedad ***[.value]*** Se accede y se obtiene el valor del
+elemento del formulario ***[user_login]*** y se le asigna a la variable ***[user]***
 
 La instruccion enviada seria:  document.getElementById('user_login').value
 
