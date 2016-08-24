@@ -24,6 +24,9 @@ La instruccion enviada seria:&nbsp;&nbsp;&nbsp;&nbsp;**XMLHttpRequest.send(form)
 
 **Codigo:&nbsp;&nbsp;&nbsp;connect = window.XMLHttpRequest ? new XMLHttpRequest() : new ActiveXObject('Microsoft.XMLHTTP');**
 
-Sino que es la instruccion [:] procedemos crear una instancia [ActiveXObject] con el objeto [Microsoft] que es la ventana de del navegador con la propiedad [XMLHTTP].
+Se Verifica si en el objeto **[window]** que es la ventana del navegador,
+que este presente la propiedad **[XMLHttpRequest]** y con la ***instruccion
+en AJAX es si existe [?]** se crea la instancia **[XMLHttpRequest]** y se asigna a la variable ***[connect]***.
+Sino que es la instruccion **[:]** procedemos crear una instancia **[ActiveXObject]** con el objeto **[Microsoft]** que es la ventana de del navegador con la propiedad **[XMLHTTP]**.
 
-El objeto XMLHttpRequest: Que proporciona la comunicación asíncrona entre las aplicaciones web y los servidores subyacentes y servicios de oficina. Con el objeto XMLHttpRequest, los clientes pueden recuperar y enviar datos XML directamente al servidor Web sin tener que recargar la página.
+* El objeto **XMLHttpRequest:** Que proporciona la comunicación asíncrona entre las aplicaciones web y los servidores subyacentes y servicios de oficina. Con el objeto **XMLHttpRequest**, los clientes pueden recuperar y enviar datos XML directamente al servidor Web sin tener que recargar la página.
