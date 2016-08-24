@@ -12,7 +12,7 @@ elemento del formulario ***[user_login]*** y se le asigna a la variable ***[user
 
 ##**refenc login.js variable form&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (2)**
 
-Codigo:   form = 'user=' + user + '&pass=' + pass + '&sesion=' + sesion;
+**Codigo:   form = 'user=' + user + '&pass=' + pass + '&sesion=' + sesion;**
 
     La variable form se le asigna los valores que va necesitar Ajax para las consultas y datos requeridos para cada evento que vayamos a realizar y los devuelve. Para el codigo:  [connect.send(form);]
 
