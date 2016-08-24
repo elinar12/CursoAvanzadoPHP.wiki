@@ -1,7 +1,5 @@
 ### **CursoAvanzadoPHP/views/app/js/login.js**
-## **login.js**
-
-**refenc login.js funcion__('user_login').value  (1)**
+##**refenc login.js funcion__('user_login').value  (1)**
 
 **Codigo:&nbsp;&nbsp;&nbsp;&nbsp;user = __('user_login').value**
 
