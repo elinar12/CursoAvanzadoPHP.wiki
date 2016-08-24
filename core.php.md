@@ -1,4 +1,4 @@
-# CursoAvanzadoPHP/core/core.php
+## CursoAvanzadoPHP/core/core.php
 
 ### **refenc core.php define('HTML_DIR','html/');  (1)**
 
